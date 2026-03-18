@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQL 优化建议"
+  short_description: "根据 SQL、表结构和执行计划分析性能瓶颈并给出改写建议"
+  default_prompt: "Use $sql-tuning-advisor 分析待优化 SQL、表结构、可选执行计划和应用侧访问模式，定位全表扫描、索引缺失、低效子查询、N+1 或排序回表等问题，并结合 PostgreSQL/MySQL 差异输出索引建议、改写 SQL 与验证步骤。"

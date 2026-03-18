@@ -1,0 +1,4 @@
+interface:
+  display_name: "接口文档生成"
+  short_description: "根据接口描述或 OpenAPI 片段生成接口文档并可选输出格式"
+  default_prompt: "Use $api-doc-drafter 根据接口功能描述、字段定义、示例报文或 OpenAPI/Swagger 片段生成标准接口文档。生成前先确认用户要 Markdown、PDF 还是两者；如果当前场景不适合等待回复，默认输出 Markdown。"
